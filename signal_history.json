@@ -3,6 +3,7 @@
     "past_signals": {},
     "current_session": {
         "name": "DAY SESSION (12:00 PM - 04:00 PM)",
-        "signals": []
-    }
-}
+        "signals": [
+            {
+                "time_str": "13:53",
+                "timestamp": 
